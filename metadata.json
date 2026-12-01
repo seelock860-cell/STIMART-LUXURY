@@ -1,0 +1,6 @@
+{
+  "name": "STIMART LUXURY",
+  "description": "Premium men's fashion & clothing brand in Port Harcourt, Rivers State, Nigeria. Wholesale and retail menswear — Premium Quality, Less Price.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
